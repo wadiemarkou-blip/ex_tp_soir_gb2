@@ -2,4 +2,8 @@ Version 1 : Catalogue des livres disponible
 Version 2 : Gestion des emprunts activée
 Liste des adhérents inscrits a SmartLibrary
 Liste des adherents ayant emprunté des livres
+ HEAD
 Master:gestion des livres complete
+
+branch gestion adherents complete
+gestion_adherentsgb2
