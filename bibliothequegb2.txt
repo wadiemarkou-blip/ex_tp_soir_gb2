@@ -1,2 +1,3 @@
 Version 1 : Catalogue des livres disponible
 Version 2 : Gestion des emprunts activée
+Liste des adhérents inscrits a SmartLibrary
